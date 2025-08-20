@@ -28,3 +28,7 @@ Copy the modded game folder to your SSD or HDD.
 Open the executable and start playing.
 
 Enjoy the complete singleplayer experience!
+
+
+The download link for now: https://www.mediafire.com/file/fh4s343hl5vk4x5/GTA+SA+Modded+RM+V1.0.rar/file
+
