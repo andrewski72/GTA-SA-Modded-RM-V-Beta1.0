@@ -3,11 +3,11 @@ GTA SA: Modded Remastered V:Beta1.0  This Gist contains files and instructions f
 
 
 
-🎮 GTA SA: Modded Remastered V1.0
+GTA SA: Modded Remastered V1.0
 
 This is a fully custom-made, ready-to-play version of GTA San Andreas Remastered.
 
-Key Points ✨
+Key Points 
 
 ✅ Fully complete and playable
 
@@ -15,11 +15,11 @@ Key Points ✨
 
 ✅ All custom content (vehicles, skins, textures, scripts) included
 
-❌ External mods cannot be added – the game is fully custom-made
+ External mods cannot be added – the game is fully custom-made
 
-⚠️ You must have a valid GTA San Andreas User Files folder, as in the official documents
+You must have a valid GTA San Andreas User Files folder, as in the official documents
 
-💡 How to Play:
+ How to Play:
 
 Make sure your GTA San Andreas User Files folder exists (usually in Documents\GTA San Andreas User Files).
 
